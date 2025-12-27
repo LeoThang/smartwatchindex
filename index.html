@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UltraSmart Watch Pro - Premium Smartwatch | Free Shipping</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Space Grotesk', sans-serif;
+            background: #fff;
+            color: #000;
+        }
+        .mono {
+            font-family: 'JetBrains Mono', monospace;
+        }
+        .sticky-cta {
+            position: sticky;
+            bottom: 0;
+            z-index: 50;
+        }
+        .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            z-index: 1000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .popup-overlay.show {
+            display: flex;
+        }
+        .popup-content {
+            background: white;
+            border: 4px solid black;
+            max-width: 600px;
+            width: 100%;
+            position: relative;
+            animation: slideIn 0.3s ease-out;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+        @keyframes slideIn {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+        @media (max-width: 640px) {
+            .popup-content {
+                border-width: 3px;
+                max-height: 95vh;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- Trust Badge Bar -->
+    <div class="bg-black text-white py-2 md:py-3 text-center text-[10px] md:text-xs mono uppercase tracking-wider border-b-2 md:border-b-4 border-black">
+        <div class="container mx-auto px-3 md:px-4">
+            <span class="block md:inline">FREE SHIPPING</span>
+            <span class="hidden md:inline"> | </span>
+            <span class="block md:inline">30-DAY GUARANTEE</span>
+            <span class="hidden md:inline"> | </span>
+            <span class="block md:inline">2-YEAR WARRANTY</span>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="py-8 md:py-16 lg:py-24 border-b-2 md:border-b-4 border-black">
+        <div class="container mx-auto px-4 md:px-6 max-w-7xl">
+            <div class="grid md:grid-cols-2 gap-8 md:gap-12 lg:gap-16 items-center">
+                <!-- Left: Product Info -->
+                <div class="order-2 md:order-1">
+                    <div class="bg-black text-white px-3 md:px-4 py-1.5 md:py-2 inline-block mb-4 md:mb-6 mono text-[10px] md:text-xs uppercase tracking-widest">
+                        LIMITED TIME: SAVE $50
+                    </div>
+                    <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-8xl font-bold mb-4 md:mb-6 leading-tight uppercase tracking-tight">
+                        UltraSmart<br class="hidden sm:block">Watch Pro
+                    </h1>
+                    <div class="mb-4 md:mb-6">
+                        <span class="text-4xl sm:text-5xl md:text-6xl font-bold mono">$299</span>
+                        <span class="text-xl md:text-2xl text-gray-500 line-through ml-2 md:ml-3 mono">$349</span>
+                    </div>
+                    <p class="text-base md:text-lg mb-6 md:mb-8 leading-relaxed max-w-lg">
+                        Experience the perfect fusion of style and technology. Your health, your time, your life—all in one stunning device.
+                    </p>
+                    
+                    <!-- Customer Rating -->
+                    <div class="flex flex-wrap items-center gap-2 md:gap-4 mb-6 md:mb-8 border-t-2 border-b-2 border-black py-3 md:py-4">
+                        <div class="flex items-center gap-1">
+                            <span class="text-lg md:text-xl font-bold">★★★★★</span>
+                        </div>
+                        <span class="font-bold mono text-sm md:text-base">4.9/5</span>
+                        <span class="text-gray-600 mono text-xs md:text-sm">(2,847 reviews)</span>
+                    </div>
+
+                    <!-- Buy Now Button - Highlighted -->
+                    <div class="mb-6 md:mb-8">
+                        <button class="w-full md:w-auto bg-black text-white px-8 md:px-12 lg:px-16 py-4 md:py-5 lg:py-6 text-lg md:text-xl font-bold uppercase tracking-wider border-2 md:border-4 border-black hover:bg-white hover:text-black transition-colors duration-200 mono">
+                            BUY NOW - $299
+                        </button>
+                        <p class="text-xs md:text-sm mt-3 md:mt-4 mono text-gray-600 uppercase tracking-wide text-center md:text-left">
+                            SECURE CHECKOUT • ALL CARDS ACCEPTED • FREE SHIPPING
+                        </p>
+                    </div>
+
+                    <!-- Trust Badges -->
+                    <div class="grid grid-cols-3 gap-1 md:gap-2 border-2 border-black">
+                        <div class="border-r-2 border-black p-3 md:p-4 text-center bg-white">
+                            <div class="text-xl md:text-2xl mb-1 md:mb-2">🚚</div>
+                            <div class="text-[10px] md:text-xs font-bold uppercase mono leading-tight">Free Shipping</div>
+                        </div>
+                        <div class="border-r-2 border-black p-3 md:p-4 text-center bg-white">
+                            <div class="text-xl md:text-2xl mb-1 md:mb-2">↩️</div>
+                            <div class="text-[10px] md:text-xs font-bold uppercase mono leading-tight">30-Day Return</div>
+                        </div>
+                        <div class="p-3 md:p-4 text-center bg-white">
+                            <div class="text-xl md:text-2xl mb-1 md:mb-2">🛡️</div>
+                            <div class="text-[10px] md:text-xs font-bold uppercase mono leading-tight">2-Year Warranty</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Product Image -->
+                <div class="order-1 md:order-2">
+                    <img 
+                        src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&h=800&fit=crop&q=90" 
+                        alt="UltraSmart Watch Pro" 
+                        class="w-full border-2 md:border-4 border-black"
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-12 md:py-16 lg:py-20 bg-white border-b-2 md:border-b-4 border-black">
+        <div class="container mx-auto px-4 md:px-6 max-w-7xl">
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-8 md:mb-12 lg:mb-16 uppercase tracking-tight text-center px-4">Why Choose UltraSmart Watch Pro?</h2>
+            <div class="grid md:grid-cols-3 gap-1 border-2 md:border-4 border-black">
+                <div class="border-r-2 md:border-r-4 border-black p-6 md:p-8 lg:p-10 bg-white hover:bg-black hover:text-white transition-colors duration-200">
+                    <div class="text-4xl md:text-5xl mb-4 md:mb-6">⌚</div>
+                    <div class="text-2xl md:text-3xl mb-3 md:mb-4 font-bold mono">01</div>
+                    <h3 class="text-xl md:text-2xl font-bold mb-3 md:mb-4 uppercase tracking-tight">Health Tracking</h3>
+                    <p class="text-sm md:text-base leading-relaxed">
+                        Monitor your heart rate, sleep patterns, and daily activity with precision. Get real-time health insights powered by AI.
+                    </p>
+                </div>
+                <div class="border-r-2 md:border-r-4 border-black p-6 md:p-8 lg:p-10 bg-white hover:bg-black hover:text-white transition-colors duration-200 md:border-l-0 border-l-2 md:border-l-0">
+                    <div class="text-4xl md:text-5xl mb-4 md:mb-6">🔋</div>
+                    <div class="text-2xl md:text-3xl mb-3 md:mb-4 font-bold mono">02</div>
+                    <h3 class="text-xl md:text-2xl font-bold mb-3 md:mb-4 uppercase tracking-tight">7-Day Battery</h3>
+                    <p class="text-sm md:text-base leading-relaxed">
+                        Never worry about charging. Our revolutionary battery technology keeps you connected for an entire week on a single charge.
+                    </p>
+                </div>
+                <div class="p-6 md:p-8 lg:p-10 bg-white hover:bg-black hover:text-white transition-colors duration-200 border-l-2 md:border-l-0 border-black">
+                    <div class="text-4xl md:text-5xl mb-4 md:mb-6">💎</div>
+                    <div class="text-2xl md:text-3xl mb-3 md:mb-4 font-bold mono">03</div>
+                    <h3 class="text-xl md:text-2xl font-bold mb-3 md:mb-4 uppercase tracking-tight">Premium Design</h3>
+                    <p class="text-sm md:text-base leading-relaxed">
+                        Crafted with premium materials and a sleek, minimalist design that complements any style—from workout to boardroom.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section class="py-12 md:py-16 lg:py-20 bg-white border-b-2 md:border-b-4 border-black">
+        <div class="container mx-auto px-4 md:px-6 max-w-7xl">
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold mb-3 md:mb-4 uppercase tracking-tight text-center px-4">What Our Customers Say</h2>
+            <p class="text-center mb-8 md:mb-12 lg:mb-16 mono text-gray-600 uppercase tracking-wider text-xs md:text-sm">Join 10,000+ Happy Customers</p>
+            
+            <div class="grid md:grid-cols-3 gap-1 border-2 md:border-4 border-black">
+                <!-- Review 1 -->
+                <div class="border-r-2 md:border-r-4 border-black p-6 md:p-8 lg:p-10 bg-white">
+                    <div class="mb-4 md:mb-6">
+                        <div class="text-lg md:text-xl mb-2 font-bold">★★★★★</div>
+                        <span class="text-[10px] md:text-xs mono text-gray-600 uppercase tracking-wide">Verified Purchase</span>
+                    </div>
+                    <p class="mb-4 md:mb-6 italic text-sm md:text-base leading-relaxed">
+                        "Best smartwatch I've ever owned! The battery life is incredible and the health tracking features are spot-on. Highly recommend!"
+                    </p>
+                    <div class="flex items-center border-t-2 border-black pt-3 md:pt-4">
+                        <div class="w-12 h-12 md:w-16 md:h-16 bg-black text-white rounded-none border-2 md:border-4 border-black flex items-center justify-center font-bold mr-3 md:mr-4 mono text-sm md:text-base">
+                            SM
+                        </div>
+                        <div>
+                            <div class="font-bold text-base md:text-lg">Sarah Mitchell</div>
+                            <div class="text-xs md:text-sm mono text-gray-600">New York, USA</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="border-r-2 md:border-r-4 border-black p-6 md:p-8 lg:p-10 bg-white md:border-l-0 border-l-2 md:border-l-0">
+                    <div class="mb-4 md:mb-6">
+                        <div class="text-lg md:text-xl mb-2 font-bold">★★★★★</div>
+                        <span class="text-[10px] md:text-xs mono text-gray-600 uppercase tracking-wide">Verified Purchase</span>
+                    </div>
+                    <p class="mb-4 md:mb-6 italic text-sm md:text-base leading-relaxed">
+                        "The design is absolutely stunning! I get compliments everywhere I go. The fitness tracking is accurate and the app is user-friendly."
+                    </p>
+                    <div class="flex items-center border-t-2 border-black pt-3 md:pt-4">
+                        <div class="w-12 h-12 md:w-16 md:h-16 bg-black text-white rounded-none border-2 md:border-4 border-black flex items-center justify-center font-bold mr-3 md:mr-4 mono text-sm md:text-base">
+                            JD
+                        </div>
+                        <div>
+                            <div class="font-bold text-base md:text-lg">James Davis</div>
+                            <div class="text-xs md:text-sm mono text-gray-600">Los Angeles, USA</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="p-6 md:p-8 lg:p-10 bg-white border-l-2 md:border-l-0 border-black">
+                    <div class="mb-4 md:mb-6">
+                        <div class="text-lg md:text-xl mb-2 font-bold">★★★★★</div>
+                        <span class="text-[10px] md:text-xs mono text-gray-600 uppercase tracking-wide">Verified Purchase</span>
+                    </div>
+                    <p class="mb-4 md:mb-6 italic text-sm md:text-base leading-relaxed">
+                        "Worth every penny! The sleep tracking feature helped me improve my sleep quality significantly. Customer service is also top-notch."
+                    </p>
+                    <div class="flex items-center border-t-2 border-black pt-3 md:pt-4">
+                        <div class="w-12 h-12 md:w-16 md:h-16 bg-black text-white rounded-none border-2 md:border-4 border-black flex items-center justify-center font-bold mr-3 md:mr-4 mono text-sm md:text-base">
+                            EW
+                        </div>
+                        <div>
+                            <div class="font-bold text-base md:text-lg">Emily Wilson</div>
+                            <div class="text-xs md:text-sm mono text-gray-600">Chicago, USA</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="py-12 md:py-16 lg:py-20 bg-white border-b-2 md:border-b-4 border-black">
+        <div class="container mx-auto px-4 md:px-6 max-w-7xl">
+            <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-8 md:mb-12 lg:mb-16 uppercase tracking-tight px-4">Trusted By Leading Brands</h2>
+            <div class="grid grid-cols-2 md:grid-cols-5 gap-1 border-2 md:border-4 border-black">
+                <div class="bg-white border-r-2 md:border-r-4 border-black p-4 md:p-6 lg:p-8 text-center font-bold text-sm md:text-base lg:text-lg mono uppercase hover:bg-black hover:text-white transition-colors duration-200">TechCrunch</div>
+                <div class="bg-white border-r-2 md:border-r-4 border-black p-4 md:p-6 lg:p-8 text-center font-bold text-sm md:text-base lg:text-lg mono uppercase hover:bg-black hover:text-white transition-colors duration-200">Forbes</div>
+                <div class="bg-white border-r-2 md:border-r-4 border-black p-4 md:p-6 lg:p-8 text-center font-bold text-sm md:text-base lg:text-lg mono uppercase hover:bg-black hover:text-white transition-colors duration-200">Wired</div>
+                <div class="bg-white border-r-2 md:border-r-4 border-black p-4 md:p-6 lg:p-8 text-center font-bold text-sm md:text-base lg:text-lg mono uppercase hover:bg-black hover:text-white transition-colors duration-200">The Verge</div>
+                <div class="bg-white p-4 md:p-6 lg:p-8 text-center font-bold text-sm md:text-base lg:text-lg mono uppercase hover:bg-black hover:text-white transition-colors duration-200">CNET</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-12 md:py-16 lg:py-20 bg-white border-b-2 md:border-b-4 border-black">
+        <div class="container mx-auto px-4 md:px-6 max-w-7xl">
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-center mb-3 md:mb-4 uppercase tracking-tight px-4">Featured Testimonials</h2>
+            <p class="text-center mb-8 md:mb-12 lg:mb-16 mono text-gray-600 uppercase tracking-wider text-xs md:text-sm">Industry Experts</p>
+            
+            <div class="grid md:grid-cols-2 gap-1 border-2 md:border-4 border-black">
+                <div class="border-r-2 md:border-r-4 border-black p-6 md:p-10 lg:p-12 bg-white">
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center mb-6 md:mb-8 border-b-2 md:border-b-4 border-black pb-4 md:pb-6 gap-4">
+                        <div class="w-16 h-16 md:w-20 md:h-20 bg-black text-white rounded-none border-2 md:border-4 border-black flex items-center justify-center font-bold text-base md:text-xl mono flex-shrink-0">
+                            DR
+                        </div>
+                        <div>
+                            <div class="font-bold text-xl md:text-2xl">Dr. Robert Chen</div>
+                            <div class="text-gray-600 mono uppercase tracking-wide text-xs md:text-sm">Health Tech Expert</div>
+                        </div>
+                    </div>
+                    <p class="text-base md:text-lg leading-relaxed italic">
+                        "As a health technology expert, I'm impressed by the accuracy of the UltraSmart Watch Pro's health monitoring features. It's one of the most reliable devices I've tested."
+                    </p>
+                </div>
+
+                <div class="p-6 md:p-10 lg:p-12 bg-white border-l-2 md:border-l-0 border-black">
+                    <div class="flex flex-col sm:flex-row items-start sm:items-center mb-6 md:mb-8 border-b-2 md:border-b-4 border-black pb-4 md:pb-6 gap-4">
+                        <div class="w-16 h-16 md:w-20 md:h-20 bg-black text-white rounded-none border-2 md:border-4 border-black flex items-center justify-center font-bold text-base md:text-xl mono flex-shrink-0">
+                            MJ
+                        </div>
+                        <div>
+                            <div class="font-bold text-xl md:text-2xl">Michael Johnson</div>
+                            <div class="text-gray-600 mono uppercase tracking-wide text-xs md:text-sm">Fitness Coach</div>
+                        </div>
+                    </div>
+                    <p class="text-base md:text-lg leading-relaxed italic">
+                        "I recommend the UltraSmart Watch Pro to all my clients. The workout tracking is precise, and the battery life means they never miss a session due to a dead device."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="py-12 md:py-16 lg:py-24 bg-black text-white border-b-2 md:border-b-4 border-black">
+        <div class="container mx-auto px-4 md:px-6 max-w-4xl text-center">
+            <h2 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6 md:mb-8 uppercase tracking-tight px-4">Ready to Transform Your Life?</h2>
+            <p class="text-lg md:text-xl mb-8 md:mb-12 mono uppercase tracking-wider">Join 10,000+ Satisfied Customers</p>
+            <div class="border-2 md:border-4 border-white p-6 md:p-10 lg:p-12 mb-8 md:mb-12 inline-block">
+                <div class="text-5xl md:text-6xl lg:text-7xl font-bold mb-2 md:mb-3 mono">$299</div>
+                <div class="text-2xl md:text-3xl line-through opacity-75 mb-3 md:mb-4 mono">$349</div>
+                <div class="text-sm md:text-base lg:text-lg mono uppercase tracking-wider">Save $50 - Limited Time</div>
+            </div>
+            <button class="bg-white text-black px-8 md:px-12 lg:px-20 py-5 md:py-6 lg:py-8 text-lg md:text-xl lg:text-2xl font-bold uppercase tracking-wider border-2 md:border-4 border-white hover:bg-black hover:text-white hover:border-white transition-colors duration-200 mono mb-6 md:mb-8 w-full sm:w-auto">
+                BUY NOW - SECURE CHECKOUT
+            </button>
+            <p class="mono text-xs md:text-sm uppercase tracking-wider opacity-75 px-4">
+                <span class="block sm:inline">FREE SHIPPING</span>
+                <span class="hidden sm:inline"> | </span>
+                <span class="block sm:inline">30-DAY GUARANTEE</span>
+                <span class="hidden sm:inline"> | </span>
+                <span class="block sm:inline">2-YEAR WARRANTY</span>
+                <span class="hidden sm:inline"> | </span>
+                <span class="block sm:inline">SECURE PAYMENT</span>
+            </p>
+        </div>
+    </section>
+
+    <!-- Sticky CTA Bar -->
+    <div class="sticky-cta bg-white border-t-2 md:border-t-4 border-black">
+        <div class="container mx-auto px-4 md:px-6 py-3 md:py-4">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-3 md:gap-4">
+                <div class="flex items-center gap-3 md:gap-6 flex-wrap justify-center sm:justify-start">
+                    <div class="text-2xl md:text-3xl lg:text-4xl font-bold mono">$299</div>
+                    <div class="text-base md:text-lg lg:text-xl text-gray-500 line-through mono">$349</div>
+                    <div class="text-xs md:text-sm font-bold uppercase mono tracking-wider">Save $50</div>
+                </div>
+                <button class="bg-black text-white px-8 md:px-10 lg:px-12 py-3 md:py-4 font-bold text-base md:text-lg uppercase tracking-wider border-2 md:border-4 border-black hover:bg-white hover:text-black transition-colors duration-200 w-full sm:w-auto mono">
+                    BUY NOW →
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup -->
+    <div id="popupOverlay" class="popup-overlay">
+        <div class="popup-content relative">
+            <!-- Close Button -->
+            <button id="closePopup" class="absolute top-2 md:top-4 right-2 md:right-4 w-8 h-8 md:w-10 md:h-10 bg-black text-white border-2 md:border-4 border-black hover:bg-white hover:text-black transition-colors duration-200 font-bold mono text-lg md:text-xl flex items-center justify-center">
+                ×
+            </button>
+            
+            <!-- Popup Content -->
+            <div class="p-6 md:p-10 lg:p-12">
+                <div class="bg-black text-white px-3 md:px-4 py-1.5 md:py-2 inline-block mb-4 md:mb-6 mono text-[10px] md:text-xs uppercase tracking-widest">
+                    SPECIAL OFFER
+                </div>
+                <h2 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-4 md:mb-6 uppercase tracking-tight">
+                    Don't Miss Out!
+                </h2>
+                <p class="text-base md:text-lg mb-6 md:mb-8 leading-relaxed">
+                    Get <strong>10% OFF</strong> your first order when you buy today. Limited time offer!
+                </p>
+                
+                <div class="mb-6 md:mb-8 border-2 md:border-4 border-black p-4 md:p-6">
+                    <div class="text-4xl md:text-5xl font-bold mono mb-2">$299</div>
+                    <div class="text-xl md:text-2xl text-gray-500 line-through mono">$349</div>
+                    <div class="text-xs md:text-sm mono uppercase tracking-wider mt-2">Save $50 Today</div>
+                </div>
+                
+                <button id="popupBuyNow" class="w-full bg-black text-white px-6 md:px-8 py-4 md:py-6 text-lg md:text-xl font-bold uppercase tracking-wider border-2 md:border-4 border-black hover:bg-white hover:text-black transition-colors duration-200 mono mb-4">
+                    BUY NOW - $299
+                </button>
+                
+                <p class="text-center text-xs md:text-sm mono text-gray-600 uppercase tracking-wide">
+                    FREE SHIPPING • 30-DAY GUARANTEE
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-8 md:py-12 lg:py-16 border-t-2 md:border-t-4 border-black">
+        <div class="container mx-auto px-4 md:px-6 max-w-7xl">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 lg:gap-12 mb-8 md:mb-12 border-b-2 md:border-b-4 border-white pb-8 md:pb-12">
+                <div class="col-span-2 md:col-span-1">
+                    <h3 class="font-bold text-xl md:text-2xl mb-4 md:mb-6 uppercase tracking-tight">UltraSmart Watch</h3>
+                    <p class="text-gray-400 mono text-xs md:text-sm">Premium smartwatches for the modern lifestyle.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 md:mb-6 uppercase tracking-tight mono text-xs md:text-sm">Customer Service</h4>
+                    <ul class="space-y-2 md:space-y-3 text-gray-400 mono text-xs md:text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">Contact Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Shipping Info</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Returns</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Warranty</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 md:mb-6 uppercase tracking-tight mono text-xs md:text-sm">Company</h4>
+                    <ul class="space-y-2 md:space-y-3 text-gray-400 mono text-xs md:text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Press</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4 md:mb-6 uppercase tracking-tight mono text-xs md:text-sm">Connect</h4>
+                    <ul class="space-y-2 md:space-y-3 text-gray-400 mono text-xs md:text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">Facebook</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Instagram</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Twitter</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center text-gray-400 mono text-xs md:text-sm uppercase tracking-wider">
+                <p>&copy; 2024 UltraSmart Watch. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Popup functionality
+        const popupOverlay = document.getElementById('popupOverlay');
+        const closePopup = document.getElementById('closePopup');
+        const popupBuyNow = document.getElementById('popupBuyNow');
+        
+        // Check if popup was already closed in this session
+        const popupClosed = sessionStorage.getItem('popupClosed');
+        
+        // Function to show popup
+        function showPopup() {
+            if (!popupClosed) {
+                popupOverlay.classList.add('show');
+                document.body.style.overflow = 'hidden'; // Prevent scrolling
+            }
+        }
+        
+        // Function to hide popup
+        function hidePopup() {
+            popupOverlay.classList.remove('show');
+            document.body.style.overflow = ''; // Restore scrolling
+            sessionStorage.setItem('popupClosed', 'true');
+        }
+        
+        // Close popup on button click
+        closePopup.addEventListener('click', hidePopup);
+        
+        // Close popup when clicking outside (on overlay)
+        popupOverlay.addEventListener('click', function(e) {
+            if (e.target === popupOverlay) {
+                hidePopup();
+            }
+        });
+        
+        // Buy Now button in popup
+        popupBuyNow.addEventListener('click', function() {
+            // Scroll to top buy button or handle purchase
+            window.location.href = '#';
+            hidePopup();
+        });
+        
+        // Scroll detection - show popup at 1/3 of page
+        let scrollTriggered = false;
+        window.addEventListener('scroll', function() {
+            if (scrollTriggered || popupClosed) return;
+            
+            const windowHeight = window.innerHeight;
+            const documentHeight = document.documentElement.scrollHeight;
+            const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            const scrollPercentage = scrollTop / (documentHeight - windowHeight);
+            
+            // Show popup when user scrolls 1/3 of the page (33%)
+            if (scrollPercentage >= 0.33) {
+                scrollTriggered = true;
+                // Small delay for better UX
+                setTimeout(showPopup, 500);
+            }
+        });
+        
+        // Close popup on Escape key
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && popupOverlay.classList.contains('show')) {
+                hidePopup();
+            }
+        });
+    </script>
+</body>
+</html>
